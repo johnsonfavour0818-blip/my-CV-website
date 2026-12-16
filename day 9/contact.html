@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Favour Johnson">
+    <meta name="description" content="Contact me">
+    <title>Contact Me</title>
+    <link rel="icon" href="../favicon.png">
+</head>
+
+<body id="top">
+    <header>
+        <h1>My Personal CV</h1>
+        <h2>Contact Information</h2>
+    </header>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Personal details</legend>
+
+            <p>
+                <label for="name">Fullname</label>
+                <input type="text" id="name" name="Fullname" placeholder="Grace Adeniyi" title="Enter your full name here" required>
+            </p>
+
+            <p>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="greatness122@gmail.com" title="Enter your email address here" required>
+            </p>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel"
+                   id="phone"
+                   name="phone"
+                   placeholder="08012345678"
+                   maxlength="11"
+                   pattern="[0-9]{11}"
+                   title="Enter an 11-digit phone number"
+                   required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional details</legend>
+
+            <label for="reason">Reason for contact:</label>
+            <select id="reason" name="reason" required>
+                <option value="">Select a reason</option>
+                <option value="enquiry">General Enquiry</option>
+                <option value="work">Work Opportunity</option>
+                <option value="feedback">Feedback</option>
+                <option value="other">Other</option>
+            </select>
+
+            <p>
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the terms and conditions</label>
+            </p>
+
+            <p>
+                <input type="radio" id="female" name="gender" value="Female" required>
+                <label for="female">Female</label>
+            </p>
+
+            <p>
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+            </p>
+        </fieldset>
+
+        <p>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Enter your message here" maxlength="200" required></textarea>
+        </p>
+
+        <p><button type="submit">message</button></p>
+        <p><button type="reset">Reset</button></p>
+    </form>
+      <article>
+        <h2>Email Me</h2>
+        <a href="mailto:gbemigift191@gmail.com">
+            Send me an email
+        </a>
+    
+      </article>
+    <aside>
+        <h2>Social Media</h2>
+
+        <a href="https://www.linkedin.com/"
+           target="_blank"
+           rel="noopener noreferrer">LinkedIn</a>
+
+        <a href="https://github.com/"
+           target="_blank"
+           rel="noopener noreferrer">GitHub</a>
+    </aside>
+
+    <a href="#top">Back to top</a>
+  
+</body>
+</html>
